@@ -1,1 +1,0 @@
-Initializes the SDK and returns the number of connected devices.
